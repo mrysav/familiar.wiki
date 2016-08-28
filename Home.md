@@ -1,11 +1,4 @@
-<h2>mitchell's 10-second guide to familiar</h2>
-<h3>I'm new. Where do I start?</h3>
-<ol>
-    <li>Click the "People" link above to see the people in the family tree.</li>
-    <li>Click the "Photos" link above to see photos that have been uploaded to the website.</li>
-    <li>Click the "Notes" link above to see notes that have been uploaded to the website.</li>
-    <li>Signed in users can leave comments on notes and photos.</li>
-</ol>
+_documentation in progress!_
 
 <h3>I'm an administrator. What can I do?</h3>
 <ol>
